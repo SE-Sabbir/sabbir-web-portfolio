@@ -2,7 +2,7 @@ import React, { useState, useEffect, useRef } from "react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import "./App.css";
-import resumePdf from "./assets/sabbir-mern-resume.pdf";
+import resumePdf from "./assets/Sabbir_Hossain_Full_Stack_Developer.pdf";
 import {
   Sun,
   Moon,
@@ -456,7 +456,7 @@ const App = () => {
             <div data-gsap="hero-item-up" className="flex flex-wrap items-center gap-6 pt-4">
               <a
                 href={resumePdf}
-                download="sabbir-mern-resume.pdf"
+                download="Sabbir_Hossain_Full_Stack_Developer.pdf"
                 className="flex items-center gap-2 px-6 py-4 font-bold text-white bg-cyan-500 rounded-full hover:bg-cyan-600 shadow-lg shadow-cyan-500/30 hover:shadow-cyan-500/50 transition-all duration-300 transform hover:-translate-y-1"
               >
                 <span>Download Resume</span>
