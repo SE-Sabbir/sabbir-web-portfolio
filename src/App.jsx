@@ -59,7 +59,7 @@ const App = () => {
      {
       id: "01",
       title: "Shoshyoneer",
-      category: "E-Commerce",
+      category: "Full-Stack E-Commerce Platform",
       description: "A responsive e-commerce platform built with React and Next.js, featuring product listings, shopping cart functionality, and secure checkout processes.",
       highlights: ["Dynamic Product Grid", "Interactive Cart Interface", "Fast Page Loading"],
       tech: ["React", "Next.js", "Node.js", "JavaScript"],
