@@ -56,8 +56,18 @@ const App = () => {
   const pageRef = useRef(null);
 
   const projectsData = [
-    {
+     {
       id: "01",
+      title: "Shoshyoneer",
+      category: "E-Commerce",
+      description: "A responsive e-commerce platform built with React and Next.js, featuring product listings, shopping cart functionality, and secure checkout processes.",
+      highlights: ["Dynamic Product Grid", "Interactive Cart Interface", "Fast Page Loading"],
+      tech: ["React", "Next.js", "Node.js", "JavaScript"],
+      liveLink: "https://shoshyoneer.vercel.app/",
+      githubLink: "https://github.com/SE-Sabbir/Shoshyoneer",
+    },
+    {
+      id: "02",
       title: "DevBlog",
       category: "Full-Stack Web App",
       description: "A modern developer blogging platform featuring rich text publishing, JWT authentication, user management, and interactive comment systems.",
@@ -68,7 +78,7 @@ const App = () => {
       featured: true,
     },
     {
-      id: "02",
+      id: "03",
       title: "NijerShop",
       category: "Full-Stack E-Commerce Platform",
       description: "A dynamic online store built with the MERN stack, featuring product listings, shopping cart functionality, and secure checkout processes.",
@@ -78,7 +88,7 @@ const App = () => {
       githubLink: "https://github.com/SE-Sabbir/e-commerce-web-frontend-nextjs",
     },
     {
-      id: "03",
+      id: "04",
       title: "Seba Hospital",
       category: "Healthcare Web Application",
         description: "A comprehensive hospital management system allowing patients to book appointments, view doctor profiles, and access healthcare services online.",
@@ -86,16 +96,6 @@ const App = () => {
       tech: ["Next.js","Node.js","MongoDB","Tailwind CSS"],
       liveLink: "https://seba-hospital-client-nextjs.vercel.app/",
       githubLink: "https://github.com/SE-Sabbir/seba-hospital-client-nextjs.git",
-    },
-    {
-      id: "04",
-      title: "Coral-web",
-      category: "E-Commerce / Landing Page",
-      description: "A sleek, responsive retail and fashion online showcase built with modern React components and high performance styling.",
-      highlights: ["Dynamic Product Grid", "Interactive Cart Interface", "Fast Page Loading"],
-      tech: ["React", "Tailwind CSS", "Vite", "JavaScript"],
-      liveLink: "https://coral-web-jet.vercel.app/",
-      githubLink: "https://github.com/SE-Sabbir/Coral-web",
     },
     {
       id: "05",
